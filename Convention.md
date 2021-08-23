@@ -3,14 +3,22 @@
 ## 1. 이슈 생성
 - github repository에 개발할 단위에 해당하는 이슈를 생성한다
 - 이슈 생성 컨벤션
-  - [대분류]소분류: 작업 내용
-  - e.g. [Page]Todo: UI 추가
+  - 제목
+    - [대분류]소분류: 작업 내용
+    - e.g. `[Page]Todo: UI 추가`
+  - 내용
+    ```
+    ### Details
+    - 작업할 내용
+    - 작업할 내용
+    ...
+    ```
 
 ## 2. 이슈에 맞는 기능 브랜치 생성
 - Git-flow에 따른 브랜치 관리 참조. [우린 Git-flow를 사용하고 있어요](https://techblog.woowahan.com/2553/)
 - 브랜치 생성 컨벤션
   - feature/기능이름#(이슈번호)
-  - e.g. feature/todo#3
+  - e.g. `feature/todo#3`
 - 해당 브랜치에서 작업하고 PR
 
 ## 3. Pull Request
