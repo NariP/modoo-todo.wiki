@@ -41,7 +41,7 @@ closes #2
 
 # Commit Message Guideline
 ```
-type: Subject
+type: Subject #(이슈번호)
 (공백)
 body
 ```
